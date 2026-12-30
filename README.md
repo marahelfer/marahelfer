@@ -6,7 +6,6 @@
 💻 interested in software engineering within defense tech  
 🛠️ currently learning Kotlin, C, Java, and systems programming 
 
-📍 Boston 
 
 ---
 
