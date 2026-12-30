@@ -3,9 +3,8 @@
 ## about me
 
 🌱 computer science student at Northeastern University  
-💻 interested in software engineering, AI, fashion tech, and defense tech  
-🛠️ currently learning Kotlin, C, Java, and systems programming  
-🎀 part-time stylist + full-time CS girl  
+💻 interested in software engineering within defense tech  
+🛠️ currently learning Kotlin, C, Java, and systems programming 
 📍 Boston 
 
 ---
@@ -22,8 +21,3 @@
 
 
 ---
-
-## currently
-
-- building my GitHub into a portfolio
-- applying for software engineering co-ops
