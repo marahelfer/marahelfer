@@ -1,4 +1,4 @@
-# hi, i'm mara 💌
+# Hi, I'm Mara Helfer 💌
 
 ## about me
 
